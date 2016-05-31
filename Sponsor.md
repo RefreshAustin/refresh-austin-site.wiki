@@ -6,7 +6,7 @@ Interested in sponsoring Refresh Austin? Thank you! Here is more info on what sp
 
 * Social media mentions
 * Logo on refreshaustin.org
-* Logo on meetup.com
+* Logo on event page on meetup
 * Ability to bring swag at the meetup
 * Announcement / time on the mic during the meetup
 
