@@ -12,13 +12,13 @@ Want to **give a talk**? [[Submit a talk! | Submit a talk]]
 
 ##2016 meeting schedule
 
-Refresh Austin meets *the second Tuesday of every month**, 7PM to 9PM, rain or shine. Our community has come to expect this regularity.
+Refresh Austin meets **the second Tuesday of every month** from 7PM to 9PM, rain or shine. 
 
 Click here for our [[schedule and upcoming talks|2016 schedule]].
 
 ##Location
 
-Refresh Austin meets at [Buffalo Billiard's](http://buffalobilliardsaustin.com/) in Downtown Austin.
+Unless we post otherwise, Refresh Austin meets at [Buffalo Billiard's](http://buffalobilliardsaustin.com/) in Downtown Austin.
 
 Address: 201 E 6th St, Austin, TX 78701 [Map it!](https://goo.gl/maps/rguXkVXdVkH2)
 
