@@ -8,7 +8,7 @@ Refresh Austin was established in 2006, and it is now one of the oldest, longest
 
 Interested in **sponsoring**? Find out more here.
 
-Want to **give a talk**? Click here for more info!
+Want to **give a talk**? [[Click here for more info | talks]]
 
 ##2016 meeting schedule
 
@@ -24,10 +24,10 @@ Address: 201 E 6th St, Austin, TX 78701 [Map it!](https://goo.gl/maps/rguXkVXdVk
 
 ## Time and format
 
-7:00PM - meeting starts
-7 - 7:10PM - mingling
-7:10PM - kickoff & jobs open mic (who's hiring / looking for work)
-7:15PM - first talk of the night, followed by Q&A
-8PM - break (refill your drinks, mingle)
-8:15PM - second talk, followed by Q&A
-9PM meeting ends
+* 7:00PM - meeting starts
+* 7 - 7:10PM - mingling
+* 7:10PM - kickoff & jobs open mic (who's hiring / looking for work)
+* 7:15PM - first talk of the night, followed by Q&A
+* 8PM - break (refill your drinks, mingle)
+* 8:15PM - second talk, followed by Q&A
+* 9PM meeting ends
