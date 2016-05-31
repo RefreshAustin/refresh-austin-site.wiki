@@ -6,15 +6,15 @@ Refresh Austin was established in 2006, and it is now one of the oldest, longest
 
 ##Contact us
 
-Interested in **sponsoring**? Find out more here.
+Interested in **sponsoring**? [[Find out more!| Sponsor]]
 
-Want to **give a talk**? [[Click here for more info | talks]]
+Want to **give a talk**? [[Submit a talk! | Submit a talk]]
 
 ##2016 meeting schedule
 
 Refresh Austin meets *the second Tuesday of every month**, 7PM to 9PM, rain or shine. Our community has come to expect this regularity.
 
-Click here for our schedule and upcoming talks.
+Click here for our [[schedule and upcoming talks|2016 schedule]].
 
 ##Location
 
