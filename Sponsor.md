@@ -1,6 +1,7 @@
 Interested in sponsoring Refresh Austin? Thank you! Here is more info on what sponsoring entails:
 
 **Cost of sponsorship:** $600
+
 **Perks:**
 
 * Social media mentions
