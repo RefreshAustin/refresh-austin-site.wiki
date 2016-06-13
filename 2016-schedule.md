@@ -6,13 +6,11 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 
 ####June 2016: Javascript edition!
 
-First talk: Javascript and design guides
+First talk: Javascript lightning talks! [Click here to sign-up](https://docs.google.com/forms/d/18GGZmcmU9PTflWBepDDDUGY7d8PYsY9yFQMLRuRpNms/viewform).
 
-Speaker: Adriana de la Cuadra
+Second talk: The Economy of Keystrokes
 
-Design and development silos are very common on many projects impairing implementation and creating unhappiness among the team. Style Guide Driven Development proposes to marry these two concepts to create a happier relationship by using a Live Style Guide that both designers and developers can use to not only document but also do their work! Learn how to incorporate this approach into your development workflow and on the way how you can use the open source tool DocumentCSS to create Live Style Guides and multi-version documentation.
-
-Second talk: Javascript lightning talks! [Click here to sign-up](https://docs.google.com/forms/d/18GGZmcmU9PTflWBepDDDUGY7d8PYsY9yFQMLRuRpNms/viewform).
+Speaker: Kyle Simpson
 
 ####July 2016
 
@@ -26,21 +24,31 @@ Second talk: OPEN!
 
 ####August 2016
 
-First talk: OPEN!
+First talk: Javascript and design guides
+
+Speaker: Adriana de la Cuadra
+
+Design and development silos are very common on many projects impairing implementation and creating unhappiness among the team. Style Guide Driven Development proposes to marry these two concepts to create a happier relationship by using a Live Style Guide that both designers and developers can use to not only document but also do their work! Learn how to incorporate this approach into your development workflow and on the way how you can use the open source tool DocumentCSS to create Live Style Guides and multi-version documentation.
 
 Second talk: OPEN!
 
 ####September 2016
 
-First talk: Tentative 'Going Freelance' talk
+First talk: Blurred Lines
 
-Second talk: Tentative 'Developing on Windows' talk
+Should designers code? Should they generalize or specialize? As a community we constantly reiterate these same arguments. What makes a great team is when each member’s lines of responsibility blurs into that of others. At thoughtbot, designers have a wide range of responsibilities from business strategy to graphic design, to implementing a great user expense in the app. Kyle discusses why this has been successful for their teams and how designer and developer lines blur together at thoughtbot.
+
+Speaker: Kyle Fiedler (@kylefiedler) leads a design team of about 30 designers at thoughtbot. He enjoys working through complex problems and coming up with simple solutions using tools such as research, design thinking, design sprints, and jobs-to-be-done to help him best understand what a product is trying to solve. He loves shipping early and iterating.
+
+Second talk: TENTATIVE 'Going Freelance' talk
 
 ####October 2016
 
-First talk: Tech lobbying panel (panelists TBD)
+First talk: Voxable talk / demo, working with voice APIs
 
-Second talk: OPEN!
+Speaker: Matt Buck (@techpeace)
+
+Second talk: TENTATIVE Tech lobbying panel (panelists TBD)
 
 ####November 2016
 
