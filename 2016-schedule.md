@@ -4,14 +4,6 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 
 ###Upcoming
 
-####June 2016: Javascript edition!
-
-First talk: Javascript lightning talks! [Click here to sign-up](https://docs.google.com/forms/d/18GGZmcmU9PTflWBepDDDUGY7d8PYsY9yFQMLRuRpNms/viewform).
-
-Second talk: The Economy of Keystrokes
-
-Speaker: Kyle Simpson
-
 ####July 2016
 
 First talk: Stop writing code
@@ -20,7 +12,11 @@ Speaker: Keith Casey, Developer Evangelist, Clarify.io
 
 We are problem solvers. We love looking at the world, seeing a problem, and attacking it with everything we've got. At the end of the day, things work and everyone goes home happy. Except that almost never happens. As developers, we try to approach every problem with code but we’re limiting ourselves to a single tool in the toolbox. If we tried to understand the details and implications of the problem, we might learn that code is the last thing we should use. This applies in our projects and work and the world as a whole because - as problem solvers - we have responsibilities to the people down the hall, across the street, and even the people sleeping on the street.
 
-Second talk: OPEN!
+Second talk: Personal security talk title TBD
+
+Speaker: Dan DeFelippi
+
+Description TBD
 
 ####August 2016
 
@@ -123,3 +119,11 @@ Second talk: #Prop1 discussion
 Speaker: Joshua Baer
 
 Let's discuss the recent outcome of #Prop1 and what it means for the Austin tech community, what we can do to move forward.
+
+####June 2016: Javascript edition!
+
+First talk: Javascript lightning talks! [Click here to sign-up](https://docs.google.com/forms/d/18GGZmcmU9PTflWBepDDDUGY7d8PYsY9yFQMLRuRpNms/viewform).
+
+Second talk: The Economy of Keystrokes
+
+Speaker: Kyle Simpson
