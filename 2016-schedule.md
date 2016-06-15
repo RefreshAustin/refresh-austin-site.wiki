@@ -122,7 +122,7 @@ Let's discuss the recent outcome of #Prop1 and what it means for the Austin tech
 
 ####June 2016: Javascript edition!
 
-First talk: Javascript lightning talks! [Click here to sign-up](https://docs.google.com/forms/d/18GGZmcmU9PTflWBepDDDUGY7d8PYsY9yFQMLRuRpNms/viewform).
+First talk: Javascript lightning talks! 
 
 Second talk: The Economy of Keystrokes
 
