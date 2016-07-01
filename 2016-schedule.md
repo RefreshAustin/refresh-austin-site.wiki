@@ -6,11 +6,11 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 
 ####July 2016
 
-First talk: Stop writing code
+First talk: Impostor Syndrome
 
-Speaker: Keith Casey, Developer Evangelist, Clarify.io
+Speaker: Casey Hunt
 
-We are problem solvers. We love looking at the world, seeing a problem, and attacking it with everything we've got. At the end of the day, things work and everyone goes home happy. Except that almost never happens. As developers, we try to approach every problem with code but we’re limiting ourselves to a single tool in the toolbox. If we tried to understand the details and implications of the problem, we might learn that code is the last thing we should use. This applies in our projects and work and the world as a whole because - as problem solvers - we have responsibilities to the people down the hall, across the street, and even the people sleeping on the street.
+Description: TBD
 
 Second talk: Personal security talk title TBD
 
@@ -26,7 +26,11 @@ Speaker: Adriana de la Cuadra
 
 Design and development silos are very common on many projects impairing implementation and creating unhappiness among the team. Style Guide Driven Development proposes to marry these two concepts to create a happier relationship by using a Live Style Guide that both designers and developers can use to not only document but also do their work! Learn how to incorporate this approach into your development workflow and on the way how you can use the open source tool DocumentCSS to create Live Style Guides and multi-version documentation.
 
-Second talk: OPEN!
+Second talk: CSS features you're not using / don't know about
+
+Speaker: Derek Gulledge
+
+Description: TBD
 
 ####September 2016
 
@@ -36,7 +40,7 @@ Should designers code? Should they generalize or specialize? As a community we c
 
 Speaker: Kyle Fiedler (@kylefiedler) leads a design team of about 30 designers at thoughtbot. He enjoys working through complex problems and coming up with simple solutions using tools such as research, design thinking, design sprints, and jobs-to-be-done to help him best understand what a product is trying to solve. He loves shipping early and iterating.
 
-Second talk: TENTATIVE 'Going Freelance' talk
+Second talk: Fresh2Design mentorship round tables
 
 ####October 2016
 
@@ -44,7 +48,7 @@ First talk: Voxable talk / demo, working with voice APIs
 
 Speaker: Matt Buck (@techpeace)
 
-Second talk: TENTATIVE Tech lobbying panel (panelists TBD)
+Second talk: Job offers talk? TBD
 
 ####November 2016
 
