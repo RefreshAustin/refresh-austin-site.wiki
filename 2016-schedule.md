@@ -26,7 +26,7 @@ Speaker: Adriana de la Cuadra
 
 Design and development silos are very common on many projects impairing implementation and creating unhappiness among the team. Style Guide Driven Development proposes to marry these two concepts to create a happier relationship by using a Live Style Guide that both designers and developers can use to not only document but also do their work! Learn how to incorporate this approach into your development workflow and on the way how you can use the open source tool DocumentCSS to create Live Style Guides and multi-version documentation.
 
-Second talk: CSS features you're not using / don't know about
+Second talk: Custom Properties in CSS - the What and the How
 
 Speaker: Derek Gulledge
 
