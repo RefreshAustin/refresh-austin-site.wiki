@@ -48,7 +48,9 @@ First talk: Voxable talk / demo, working with voice APIs
 
 Speaker: Matt Buck (@techpeace)
 
-Second talk: Job offers talk? TBD
+Second talk: Evaluating job offers
+
+Speaker: Brian Showers, RetailMeNot
 
 ####November 2016
 
