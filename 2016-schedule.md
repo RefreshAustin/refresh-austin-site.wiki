@@ -6,7 +6,7 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 
 ####August 2016
 
-First talk: Javascript and design guides
+First talk: Style Guide Driven Development
 
 Speaker: Adriana de la Cuadra
 
