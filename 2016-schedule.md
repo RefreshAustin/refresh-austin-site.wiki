@@ -4,20 +4,6 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 
 ###Upcoming
 
-####July 2016
-
-First talk: Impostor Syndrome
-
-Speaker: Casey Hunt
-
-Description: TBD
-
-Second talk: Personal security talk title TBD
-
-Speaker: Dan DeFelippi
-
-Description TBD
-
 ####August 2016
 
 First talk: Javascript and design guides
@@ -30,7 +16,7 @@ Second talk: Custom Properties in CSS - the What and the How
 
 Speaker: Derek Gulledge
 
-Description: TBD
+Description: Custom properties are a fairly new technology in CSS and can be utilized in interesting ways. This talk will explain what they are how you can use them.
 
 ####September 2016
 
@@ -54,7 +40,7 @@ Speaker: Brian Showers, RetailMeNot
 
 ####November 2016
 
-First talk: OPEN!
+First talk: Topic TBD by Scott Hudson
 
 Second talk: OPEN!
 
@@ -133,3 +119,17 @@ First talk: Javascript lightning talks!
 Second talk: The Economy of Keystrokes
 
 Speaker: Kyle Simpson
+
+####July 2016
+
+First talk: Impostor Syndrome
+
+Speaker: Casey Hunt
+
+Description: Impostor Complex: not officially recognized as a psychological disorder yet experienced by nearly everyone. As a Hybrid, I am a little bit of everything and therefore am none of those things. I’ve been an impostor all my life, literally living the mantra, “fake it ’til you make it.” Me, you, a half hour and some uncomfortable honesty. Let’s be impostors together and maybe, just maybe, I’ll help you figure out how to deal.
+
+Second talk: Digital Security and Privacy for Non-Hackers
+
+Speaker: Dan DeFelippi
+
+Description: As geeks we’re expected to know everything about protecting ourselves in a hostile online environment. Data breeches are on the rise and media hype makes it sound like everyone is out to get you. Unless you work in computer security it’s hard to know the facts. This talk outlines the actual risks and simple steps you can take to protect yourself.
