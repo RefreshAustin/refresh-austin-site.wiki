@@ -30,7 +30,7 @@ Speaker: Brian Showers, RetailMeNot
 
 First talk: Topic TBD by Scott Hudson
 
-Second talk: OPEN!
+Second talk: Topic TBD Jon Loyens (data.world)
 
 ####December 2016
 
