@@ -4,18 +4,6 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 
 ###Upcoming
 
-####September 2016
-
-First talk: Blurred Lines
-
-Should designers code? Should they generalize or specialize? As a community we constantly reiterate these same arguments. What makes a great team is when each member’s lines of responsibility blurs into that of others. At thoughtbot, designers have a wide range of responsibilities from business strategy to graphic design, to implementing a great user experience in the app. Kyle discusses why this has been successful for their teams and how designer and developer lines blur together at thoughtbot.
-
-Speaker: Kyle Fiedler (@kylefiedler) leads a design team of about 30 designers at thoughtbot. He enjoys working through complex problems and coming up with simple solutions using tools such as research, design thinking, design sprints, and jobs-to-be-done to help him best understand what a product is trying to solve. He loves shipping early and iterating.
-
-Second talk: The myth of the unicorn
-
-Description: We'll be discussing what it means to be a so called "unicorn". Do they exist? What are the "definitions" (i.e. developer/designer, UI/UX)? How do unicorns find fulfillment in their jobs? How do managers ensure unicorns are taken care of and not taken advantage of?
-
 ####October 2016
 
 First talk: Working with voice APIs and Voxable
@@ -135,3 +123,17 @@ Second talk: Custom Properties in CSS - the What and the How
 Speaker: Derek Gulledge
 
 Description: Custom properties are a fairly new technology in CSS and can be utilized in interesting ways. This talk will explain what they are how you can use them.
+
+####September 2016
+
+First talk: Blurred Lines
+
+Should designers code? Should they generalize or specialize? As a community we constantly reiterate these same arguments. What makes a great team is when each member’s lines of responsibility blurs into that of others. At thoughtbot, designers have a wide range of responsibilities from business strategy to graphic design, to implementing a great user experience in the app. Kyle discusses why this has been successful for their teams and how designer and developer lines blur together at thoughtbot.
+
+Speaker: Kyle Fiedler (@kylefiedler) leads a design team of about 30 designers at thoughtbot. He enjoys working through complex problems and coming up with simple solutions using tools such as research, design thinking, design sprints, and jobs-to-be-done to help him best understand what a product is trying to solve. He loves shipping early and iterating.
+
+Second talk: Hackathoning a Salary
+
+Speaker: Hannah Oppenheimer (@opihana)
+
+Description: Get rich quick! Or not. Either way, participating in a hackathon can be a rewarding (and weird) experience. I was lucky enough to win a few hackathons, earn $60,000 doing it, and even got a real job out of it. I’ll tell you what my teams did well, what we failed miserably on, and how it actually helped us become better developers and designers in a startup environment.
