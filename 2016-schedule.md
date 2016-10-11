@@ -16,7 +16,11 @@ Speaker: Brian Showers, RetailMeNot
 
 ####November 2016
 
-First talk: Topic TBD by Scott Hudson
+First talk: Psychology of Motivation
+
+Speaker: Scott Hudson
+
+Description: Learning to code in my early twenties without any prior training in hopes of landing a job was one of the hardest things I've ever attempted, and staying motivated to continue grinding through problems was incredibly challenging, especially early on in my journey. At the time, I never expected to use any of the concepts I picked up studying Exercise Science in undergrad. Looking back, one course, The Psychology of Sport and Motivation, turned out to be an invaluable resource that I have used repeatedly throughout my programming journey.  The goal of this talk is to introduce others to these concepts in the hope that it will help others the way it helped me.
 
 Second talk: Topic TBD Jon Loyens (data.world)
 
