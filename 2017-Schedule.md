@@ -1,16 +1,7 @@
-##2016 schedule of talks
+##2017 schedule of talks
 
 Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here is the schedule for this year, and upcoming talks.
 
-<!-- TEMPLATE
-First talk: Working with voice APIs and Voxable
-
-Speaker: Matt Buck (@techpeace)
-
-Second talk: Evaluating job offers
-
-Speaker: Brian Showers, RetailMeNot
--->
 ###Upcoming
 
 ####January 2017
