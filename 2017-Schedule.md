@@ -16,7 +16,7 @@ Description: The Refresh Austin team will present an update on the status of the
 
 Sponsor: TBD
 
-#### February 2016
+#### February 2017
 
 First talk: TBD
 Speaker: TBD
@@ -28,7 +28,7 @@ Description: TBD
 
 Sponsor: TBD
 
-####March 2016
+####March 2017
 
 **No meeting due to SXSW!**
 
