@@ -7,12 +7,12 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 ####January 2017
 
 First talk: TBD
-Speaker: TBD
+Speaker: Jon Loyens
 Description: TBD
 
-Second talk: TBD
-Speaker: TBD
-Description: TBD
+Second talk: The State of Refresh
+Speaker: The Refresh Austin team
+Description: The Refresh Austin team will present an update on the status of the organization and solicit feedback from the community. This is your time to make suggestions on what topics you'd like to hear about in 2017!
 
 Sponsor: TBD
 
