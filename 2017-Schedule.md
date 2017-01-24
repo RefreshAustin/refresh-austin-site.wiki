@@ -19,7 +19,7 @@ Sponsor: TBD
 #### February 2017
 
 First talk: TBD
-Speaker: TBD
+Speaker: Dan Newcomer
 Description: TBD
 
 Second talk: TBD
