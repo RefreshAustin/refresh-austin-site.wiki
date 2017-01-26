@@ -7,7 +7,7 @@ Refresh Austin meets the **second Tuesday** of every month, rain or shine! Here 
 ####January 2017
 
 First talk: TBD
-Speaker: Jon Loyens
+Speaker: TBD
 Description: TBD
 
 Second talk: The State of Refresh
@@ -41,16 +41,18 @@ Description: The only way to avoid crippling issues and resolve critical outages
 In this session I’ll break down the expansive monitoring landscape into 5 categories and provide a framework to help you ensure full coverage. I’ll also touch on why these categories are important to your business and share the top criteria to consider when evaluating your options.
 
 Second talk: TBD
-Speaker: TBD
+Speaker: Jon Loyens
 Description: TBD
 
 Sponsor: TBD
 
 ####May 2017
 
-First talk: TBD
-Speaker: TBD
-Description: TBD
+First talk: The 5 existential crises of working in tech
+Speaker: Brandon Hayes
+Description: Have you ever felt like you are in the passenger seat of your career? By simply looking around and seeing how few 20+ year veterans you work with, you're actually staring our industry's sustainability problem right in the face. But the software industry needs you still contributing 20 years from now! Fret not, we can start fixing these problems, right now, in your own job.
+
+Using in-depth research across companies of all sizes, you'll come away with a plan to start designing a sustainable career track to help you grow in skill, influence, and income now and long into the future.
 
 Second talk: TBD
 Speaker: TBD
