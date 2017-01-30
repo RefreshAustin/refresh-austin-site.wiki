@@ -66,7 +66,7 @@ Sponsor: TBD
 
 First talk: Using the Happiness Metric to Develop a High Performing Team
 Speaker: Dan Corbin
-Description: TBD
+Description: Learn how incorporating the Happiness Metric into your continuous improvement process can result in a more focused, productive, and collaborative team. We'll discuss concrete ways you can use the metric to improve systemic issues which will result in not only in better team morale but more satisfied customers.
 
 Second talk: TBD
 Speaker: TBD
