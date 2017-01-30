@@ -18,7 +18,7 @@ Sponsor: TBD
 
 #### February 2017
 
-First talk: TBD
+First talk: Getting Unstuck
 Speaker: Dan Newcomer
 Description: TBD
 
