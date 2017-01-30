@@ -62,8 +62,8 @@ Sponsor: TBD
 
 ####June 2017
 
-First talk: TBD
-Speaker: TBD
+First talk: Using the Happiness Metric to Develop a High Performing Team
+Speaker: Dan Corbin
 Description: TBD
 
 Second talk: TBD
