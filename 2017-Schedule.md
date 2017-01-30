@@ -20,7 +20,9 @@ Sponsor: TBD
 
 First talk: Getting Unstuck
 Speaker: Dan Newcomer
-Description: TBD
+Description: Have you ever felt stuck? Are the experiences that surround your daily routine a blocker to discovery?
+
+This is a conversation and experiment in helping others who might have run into the same ruts I may have- from one creative burnout to another.
 
 Second talk: TBD
 Speaker: TBD
