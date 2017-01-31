@@ -56,8 +56,8 @@ Description: Have you ever felt like you are in the passenger seat of your caree
 
 Using in-depth research across companies of all sizes, you'll come away with a plan to start designing a sustainable career track to help you grow in skill, influence, and income now and long into the future.
 
-Second talk: TBD
-Speaker: TBD
+Second talk: Indie Blogging
+Speaker: Manton Reece
 Description: TBD
 
 Sponsor: TBD
