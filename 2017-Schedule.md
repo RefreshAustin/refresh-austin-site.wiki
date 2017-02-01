@@ -25,7 +25,7 @@ Description: Have you ever felt stuck? Are the experiences that surround your da
 This is a conversation and experiment in helping others who might have run into the same ruts I may have- from one creative burnout to another.
 
 Second talk: TBD
-Speaker: TBD
+Speaker: Youssef Chaker
 Description: TBD
 
 Sponsor: TBD
