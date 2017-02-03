@@ -76,9 +76,9 @@ Sponsor: TBD
 
 ####July 2017
 
-First talk: TBD
-Speaker: TBD
-Description: TBD
+First talk: Panel on independent contracting
+Speaker: Scott Thompson, Annette Priest
+Description: Panel discussion on independent contracting and consulting as a cross meetup with UXPA
 
 Second talk: TBD
 Speaker: TBD
