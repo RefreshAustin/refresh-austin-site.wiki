@@ -24,9 +24,9 @@ Description: Have you ever felt stuck? Are the experiences that surround your da
 
 This is a conversation and experiment in helping others who might have run into the same ruts I may have- from one creative burnout to another.
 
-Second talk: TBD
+Second talk: Building a Real World Inspired UI
 Speaker: Youssef Chaker
-Description: TBD
+Description: Showing how a "can do" attitude and some patience can tap into the power of CSS to create very complex, yet fun, UIs without resorting to images. In other terms, why developers and designers should not be scared of creating something fun.
 
 Sponsor: TBD
 
