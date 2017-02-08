@@ -18,14 +18,13 @@ Sponsor: TBD
 
 #### February 2017
 
-First talk: Getting Unstuck
-Speaker: Dan Newcomer
+First talk: Getting Unstuck 
+Speaker: Dan Newcomer 
 Description: Have you ever felt stuck? Are the experiences that surround your daily routine a blocker to discovery?
-
 This is a conversation and experiment in helping others who might have run into the same ruts I may have- from one creative burnout to another.
 
-Second talk: Building a Real World Inspired UI
-Speaker: Youssef Chaker
+Second talk: Building a Real World Inspired UI 
+Speaker: Youssef Chaker 
 Description: Showing how a "can do" attitude and some patience can tap into the power of CSS to create very complex, yet fun, UIs without resorting to images. In other terms, why developers and designers should not be scared of creating something fun.
 
 Sponsor: TBD
