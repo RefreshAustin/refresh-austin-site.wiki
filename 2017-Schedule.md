@@ -92,7 +92,8 @@ Manton Reece
 TBD
 
 ##### Sponsor:
-TBD
+
+Microsoft
 
 #### June 2017
 
@@ -105,8 +106,10 @@ Learn how incorporating the Happiness Metric into your continuous improvement pr
 
 ##### Second talk:
 TBD
+
 ##### Speaker:
-TBD
+Michelle Greer
+
 ##### Description:
 TBD
 
