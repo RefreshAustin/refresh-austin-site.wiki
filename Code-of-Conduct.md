@@ -35,13 +35,13 @@ If you see something, say something.
 
 If‭ ‬you‭ ‬are‭ ‬subject‭ ‬to‭ ‬or‭ ‬witness‭ ‬unacceptable‭ ‬behavior,‭ ‬or‭ ‬have‭ ‬any‭ ‬other‭ ‬concerns,‭ ‬please‭ ‬notify‭ ‬a‭ ‬community‭ ‬organizer‭ ‬as‭ ‬soon‭ ‬as‭ ‬possible.‭
 
-Cecy Correa: cecycorrea@gmail.com @cecycorrea
-Ryan Joy: atxryan@gmail.com @atxryan
-Kim Loop: lkloop@gmail.com @kimloop
-William Yarbrough: william@wcyarbrough.com @wcyarbrough
-Travis Swicegood: travis@domain51.com @tswicegood 
-Casey Hunt: casey.hunt@gmail.com @caseymhunt
-Robert Banh: robert.banh@gmail.com @robertbanh
+- Alex Jones: @alex
+- Caleb Thompson: caleb@calebthompson.io @calebthompson
+- Ryan Joy: atxryan@gmail.com @atxryan
+- Kim Loop: lkloop@gmail.com @kimloop
+- William Yarbrough: william@wcyarbrough.com @wcyarbrough
+- Travis Swicegood: travis@domain51.com @tswicegood 
+- Pat Ramsey: @pat_ramsey
 
 Additionally,‭ ‬community‭ ‬organizers‭ ‬are‭ ‬available‭ ‬to‭ ‬help‭ ‬community‭ ‬members‭ ‬engage‭ ‬with‭ ‬local‭ ‬law‭ ‬enforcement‭ ‬or‭ ‬to‭ ‬otherwise‭ ‬help‭ ‬those‭ ‬experiencing‭ ‬unacceptable‭ ‬behavior‭ ‬feel‭ ‬safe.‭ ‬In‭ ‬the‭ ‬context‭ ‬of‭ ‬in-person‭ ‬events,‭ ‬organizers‭ ‬will‭ ‬also‭ ‬provide‭ ‬escorts‭ ‬as‭ ‬desired‭ ‬by‭ ‬the‭ ‬person‭ ‬experiencing‭ ‬distress.
 
