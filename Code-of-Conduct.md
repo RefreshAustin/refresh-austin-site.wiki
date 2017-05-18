@@ -35,7 +35,7 @@ If you see something, say something.
 
 If‭ ‬you‭ ‬are‭ ‬subject‭ ‬to‭ ‬or‭ ‬witness‭ ‬unacceptable‭ ‬behavior,‭ ‬or‭ ‬have‭ ‬any‭ ‬other‭ ‬concerns,‭ ‬please‭ ‬notify‭ ‬a‭ ‬community‭ ‬organizer‭ ‬as‭ ‬soon‭ ‬as‭ ‬possible.‭
 
-- Alex Jones: @alex
+- Alex Jones: alex@refreshaustin.org @alex
 - Caleb Thompson: caleb@calebthompson.io @calebthompson
 - Ryan Joy: atxryan@gmail.com @atxryan
 - Kim Loop: lkloop@gmail.com @kimloop
