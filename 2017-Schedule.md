@@ -119,9 +119,9 @@ TBD
 #### July 2017
 
 ##### First talk:
-Panel on freelancing/ independent contracting
+Panel on freelancing/ independent contracting as a designer
 ##### Speaker:
-Scott Thompson, Annette Priest, &  Eric Nordquist
+Scott Thompson, Annette Priest, Rebecca Loar, &  Eric Nordquist
 ##### Description:
 Panel discussion on independent contracting and consulting as a cross meet-up with UXPA
 ##### Second talk:
