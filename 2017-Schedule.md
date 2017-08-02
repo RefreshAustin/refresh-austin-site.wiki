@@ -156,11 +156,11 @@ TBD
 #### September 2017
 
 ##### First talk:
-TBD
+Selling a Design System Before Asking for Buy-In
 ##### Speaker:
-TBD
+Ryan Rumsey - Director of Experience Design at EA
 ##### Description:
-TBD
+Design Systems: they’re all the rage right now, as they should be. Teams at Salesforce, GE, Airbnb, IBM, and others are sharing wonderful stories of constructing, managing, and operating Design Systems. This is not one of those stories. Instead, this talk will detail how the Experience Design team at EA sold and gained adoption of an internal Design System before asking for buy-in to build it.
 
 ##### Second talk:
 TBD
