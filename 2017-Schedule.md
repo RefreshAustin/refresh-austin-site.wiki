@@ -174,12 +174,12 @@ TBD
 
 #### October 2017
 
-##### First talk: 
-Vague But Exciting
-##### Speaker: 
-Dave Rupert
+##### First talk:
+TBD
+##### Speaker:
+TBD
 ##### Description:
-These three words are etched into the history of the World Wide Web. I think these three words leave a legacy for the Web and can teach us a lot about how we design and build products. We’ll delve deep into the art of prototyping and learn how to do it well.
+TBD
 
 ##### Second talk:
 TBD
@@ -193,12 +193,12 @@ TBD
 
 #### November 2017
 
-##### First talk:
-TBD
-##### Speaker:
-TBD
+##### First talk: 
+Vague But Exciting
+##### Speaker: 
+Dave Rupert
 ##### Description:
-TBD
+These three words are etched into the history of the World Wide Web. I think these three words leave a legacy for the Web and can teach us a lot about how we design and build products. We’ll delve deep into the art of prototyping and learn how to do it well.
 
 ##### Second talk:
 TBD
