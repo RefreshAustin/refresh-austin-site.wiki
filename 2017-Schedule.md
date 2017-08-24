@@ -175,9 +175,11 @@ TBD
 #### October 2017
 
 ##### First talk:
-TBD
+Title: TBD
+
 ##### Speaker:
-TBD
+Cecy Correa
+
 ##### Description:
 TBD
 
