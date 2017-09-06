@@ -175,13 +175,14 @@ TBD
 #### October 2017
 
 ##### First talk:
-Title: TBD
+Title: The Psychology of Fake News (and What Tech Can Do About It)
 
 ##### Speaker:
 Cecy Correa
 
 ##### Description:
-TBD
+Fake news is not a tech problem, it’s a human problem. To build the tools necessary to combat fake news, technologists must think differently. We must understand the psychology behind fake news to arrive at a solution that is human-centric and attainable.
+
 
 ##### Second talk:
 TBD
